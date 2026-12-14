@@ -1,11 +1,7 @@
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/java-cadabra/.github/main/profile/img/logo-dark.svg">
-  <img src="https://raw.githubusercontent.com/java-cadabra/.github/main/profile/img/logo-light.svg" alt="JavaCadabra logo: a rabbit coming out of a top hat" width="96">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/java-cadabra/.github/main/profile/img/banner-dark.svg">
+  <img src="https://raw.githubusercontent.com/java-cadabra/.github/main/profile/img/banner-light.svg" alt="JavaCadabra: a rabbit coming out of a top hat" width="100%">
 </picture>
-
-# JavaCadabra
-
-**A bit of magic for Java, with no tricks: open source tools, skills and sample projects.**
 
 Open tools and reference projects for Java developers working with AI agents. Measured, documented and ready to use.
 
