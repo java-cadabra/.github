@@ -9,7 +9,7 @@
 
 Open tools and reference projects for Java developers working with AI agents. Measured, documented and ready to use.
 
-✍️ [Blog](https://javacadabra.vercel.app/) (in Spanish) · 👤 [Who is behind this](https://github.com/vicente-priego-aviles) · 🇪🇸 En español, al final
+🌐 [Website](https://java-cadabra.github.io/) · 👤 [Who is behind this](https://github.com/vicente-priego-aviles) · 🇪🇸 En español, al final
 
 ## Tools for coding agents
 
@@ -61,7 +61,7 @@ Flight, hotel and car bookings orchestrated with Camunda 8: six microservices wi
 
 Herramientas abiertas y proyectos de referencia para desarrollar en Java con agentes de IA. Medidos, documentados y listos para usar.
 
-✍️ [Blog](https://javacadabra.vercel.app/) · 👤 [Quién está detrás](https://github.com/vicente-priego-aviles)
+🌐 [Web](https://java-cadabra.github.io/es/) · 👤 [Quién está detrás](https://github.com/vicente-priego-aviles)
 
 ### Herramientas para agentes
 
