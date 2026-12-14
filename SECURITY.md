@@ -2,7 +2,7 @@
 
 🇪🇸 [En español](#seguridad)
 
-**Please do not report vulnerabilities in a public issue.** Report them privately: in the affected repository, open the **Security** tab and choose **Report a vulnerability**. Only the maintainers can see the report.
+**Please do not report vulnerabilities in a public issue.** Report them privately: in the affected repository, open the **Security and quality** tab and choose **Report a vulnerability**. Only the maintainers can see the report.
 
 Include what you can of the following:
 
@@ -24,7 +24,7 @@ If the problem is in a dependency or in an official skill included here, report 
 
 # Seguridad
 
-**No avises de una vulnerabilidad en un issue público.** Hazlo en privado: en el repositorio afectado, abre la pestaña **Security** y elige **Report a vulnerability**. Solo quienes lo mantienen pueden ver el aviso.
+**No avises de una vulnerabilidad en un issue público.** Hazlo en privado: en el repositorio afectado, abre la pestaña **Security and quality** y elige **Report a vulnerability**. Solo quienes lo mantienen pueden ver el aviso.
 
 Incluye lo que puedas de esto:
 
