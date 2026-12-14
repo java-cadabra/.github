@@ -1,7 +1,9 @@
+<p align="center">
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/java-cadabra/.github/main/profile/img/banner-dark.svg">
-  <img src="https://raw.githubusercontent.com/java-cadabra/.github/main/profile/img/banner-light.svg" alt="JavaCadabra: a rabbit coming out of a top hat" width="100%">
+  <img src="https://raw.githubusercontent.com/java-cadabra/.github/main/profile/img/banner-light.svg" alt="JavaCadabra: a rabbit coming out of a top hat" width="600">
 </picture>
+</p>
 
 Open tools and reference projects for Java developers working with AI agents. Measured, documented and ready to use.
 
