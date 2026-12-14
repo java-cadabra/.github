@@ -1,0 +1,34 @@
+name: Bug · Error
+description: Something does not work or is wrong · Algo no funciona o está mal
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Write in English or Spanish. For a security problem, do not use this form: see the [security policy](https://github.com/java-cadabra/.github/blob/main/SECURITY.md).
+
+        Escribe en español o en inglés. Si es un problema de seguridad, no uses este formulario: mira la [política de seguridad](https://github.com/java-cadabra/.github/blob/main/SECURITY.md#seguridad).
+  - type: textarea
+    id: what
+    attributes:
+      label: What happens, and what did you expect? · ¿Qué pasa y qué esperabas?
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: How to reproduce it · Cómo reproducirlo
+      description: Steps, commands, or a link to the page or file · Pasos, comandos, o un enlace a la página o al archivo
+    validations:
+      required: true
+  - type: textarea
+    id: environment
+    attributes:
+      label: Versions · Versiones
+      description: Those that matter, such as the skill, Java, Claude Code or the operating system · Las que influyan, como la skill, Java, Claude Code o el sistema operativo
+  - type: textarea
+    id: logs
+    attributes:
+      label: Output or logs · Salida o logs
+      description: Remove passwords, tokens and personal data · Quita contraseñas, tokens y datos personales
+      render: text

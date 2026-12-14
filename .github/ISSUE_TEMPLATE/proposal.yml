@@ -1,0 +1,21 @@
+name: Proposal · Propuesta
+description: An improvement or something new · Una mejora o algo nuevo
+labels: [enhancement]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: What problem does it solve? · ¿Qué problema resuelve?
+      description: Write in English or Spanish · Escribe en español o en inglés
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: What do you propose? · ¿Qué propones?
+    validations:
+      required: true
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Alternatives and links · Alternativas y enlaces
