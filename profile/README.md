@@ -34,6 +34,22 @@ A software factory for Claude Code. It sets up, for each project, a versioned me
 
 📖 [Guide](https://java-cadabra.github.io/meta-harness-factory/) (in Spanish) · 🧪 [meta-harness-petclinic](https://github.com/java-cadabra/meta-harness-petclinic), the Spring PetClinic Modulith used to test and measure it
 
+## Reference projects in Java
+
+Their documentation is in Spanish.
+
+### [arquitectura-microservicios](https://github.com/java-cadabra/arquitectura-microservicios)
+
+Microservices with Spring Boot from zero to pro: an online shop built chapter by chapter, with one Git branch per chapter. Hexagonal DDD, Neo4j and PostgreSQL, RabbitMQ and Kafka, transactional outbox, and the Saga pattern solved twice, with choreography and with orchestration.
+
+`Java 25` `Spring Boot 4.1`
+
+### [sistema-reservas-viaje](https://github.com/java-cadabra/sistema-reservas-viaje)
+
+Flight, hotel and car bookings orchestrated with Camunda 8: six microservices with hexagonal DDD, parallel bookings and Saga compensations. It is a learning project in progress and has no automated tests yet.
+
+`Java 25` `Spring Boot 4.1` `Camunda 8.9`
+
 ---
 
 <details>
@@ -69,5 +85,19 @@ npx skills add java-cadabra/forja --list
 Una software factory para Claude Code. Monta en cada proyecto una memoria versionada en Obsidian, carriles de trabajo según el riesgo del cambio, hooks que hacen cumplir las reglas y revisiones con subagentes de contexto limpio. Pensada para Java con Spring Boot, DDD hexagonal, Camunda 8 y Vaadin; el núcleo sirve para cualquier proyecto.
 
 📖 [Guía](https://java-cadabra.github.io/meta-harness-factory/) · 🧪 [meta-harness-petclinic](https://github.com/java-cadabra/meta-harness-petclinic), el Spring PetClinic Modulith con el que se prueba y se mide
+
+### Proyectos de referencia en Java
+
+#### [arquitectura-microservicios](https://github.com/java-cadabra/arquitectura-microservicios)
+
+De cero a pro en microservicios con Spring Boot: una tienda online construida capítulo a capítulo, con una rama de Git por capítulo. DDD hexagonal, Neo4j y PostgreSQL, RabbitMQ y Kafka, outbox transaccional y el patrón Saga resuelto de dos maneras: con coreografía y con orquestación.
+
+`Java 25` `Spring Boot 4.1`
+
+#### [sistema-reservas-viaje](https://github.com/java-cadabra/sistema-reservas-viaje)
+
+Reservas de vuelo, hotel y coche orquestadas con Camunda 8: seis microservicios con DDD hexagonal, reservas en paralelo y compensaciones con el patrón Saga. Es un proyecto de aprendizaje en marcha y todavía no tiene tests automáticos.
+
+`Java 25` `Spring Boot 4.1` `Camunda 8.9`
 
 </details>
